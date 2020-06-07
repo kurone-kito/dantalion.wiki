@@ -23,7 +23,7 @@ npm install --save @kurone-kito/dantalion-core
 ## CLI edition
 
 ```sh
-$ dantalion personality 1993-10-09
+dantalion personality 1993-10-09
 ```
 
 ## Library edition
@@ -53,7 +53,7 @@ console.log(getPersonality('1993-10-09'));
 ## CLI edition
 
 ```sh
-$ dantalion detail 555
+dantalion detail 555
 ```
 
 ## Library edition
