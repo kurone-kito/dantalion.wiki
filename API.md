@@ -31,11 +31,11 @@ type getDetail = (genius: Genius) => Detail | undefined;
 
 ### Parameters
 
-- [[`genius`|types#genius]]: The types of personality.
+- [[`genius`|Types#genius]]: The types of personality.
 
 ### Returns
 
-[[Detailed information on personality|types#detail]].
+[[Detailed information on personality|Types#detail]].
 
 **(CLI only)**: If the param is invalid, it will be available arguments list.  
 **(Library only)**: If the param is invalid, it will be `undefined`.
@@ -77,4 +77,4 @@ type getPersonality = (
 
 ### Returns
 
-The object that the [[personality information|types#personality]]. If the date is over the range, it will be `undefined`.
+The object that the [[personality information|Types#personality]]. If the date is over the range, it will be `undefined`.
