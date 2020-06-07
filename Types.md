@@ -63,7 +63,7 @@ interface Personality {
 
 | Property     | Type                                   | Description                  |
 | :----------- | :------------------------------------- | :--------------------------- |
-| `cycle`      | `number`(#cycle)                       | The sub-personality (cycle). |
+| `cycle`      | `number`                               | The sub-personality (cycle). |
 | `inner`      | [`Genius`](#genius)                    | The inner personality.       |
 | `lifeBase`   | [`LifeBase`](#lifebase)                | The life base.               |
 | `outer`      | [`Genius`](#genius)                    | The outer personality.       |
