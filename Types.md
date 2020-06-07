@@ -35,16 +35,16 @@ interface Detail {
 }
 ```
 
-| Property        | Type            | Description                                     |
-| :-------------- | :-------------- | :---------------------------------------------- |
-| `affinity`      | `Affinity`      | The lists of affinity by genius type.           |
-| `brain`         | `Brain`         | The types of thought method.                    |
-| `communication` | `Communication` | The types of dialogue policy.                   |
-| `management`    | `Management`    | The types that the risk management method.      |
-| `motivation`    | `Motivation`    | The types of easy to the motivated environment. |
-| `position`      | `Position`      | The types for role.                             |
-| `response`      | `Response`      | The types for role.                             |
-| `vector`        | `Vector`        | Vector of genius type.                          |
+| Property        | Type                              | Description                                     |
+| :-------------- | :-------------------------------- | :---------------------------------------------- |
+| `affinity`      | [`Affinity`](#affinity)           | The lists of affinity by genius type.           |
+| `brain`         | [`Brain`](#brain)                 | The types of thought method.                    |
+| `communication` | [`Communication`](#communication) | The types of dialogue policy.                   |
+| `management`    | [`Management`](#management)       | The types that the risk management method.      |
+| `motivation`    | [`Motivation`](#motivation)       | The types of easy to the motivated environment. |
+| `position`      | [`Position`](#position)           | The types for role.                             |
+| `response`      | [`Response`](#response)           | The types for role.                             |
+| `vector`        | [`Vector`](#vector)               | Vector of genius type.                          |
 
 ### `Personality`
 
@@ -61,14 +61,14 @@ interface Personality {
 }
 ```
 
-| Property     | Type                     | Description                  |
-| :----------- | :----------------------- | :--------------------------- |
-| `cycle`      | `number`                 | The sub-personality (cycle). |
-| `inner`      | `Genius`                 | The inner personality.       |
-| `lifeBase`   | `LifeBase`               | The life base.               |
-| `outer`      | `Genius`                 | The outer personality.       |
-| `potentials` | `[Potential, Potential]` | The potential.               |
-| `workStyle`  | `Genius`                 | The personality at working.  |
+| Property     | Type                                   | Description                  |
+| :----------- | :------------------------------------- | :--------------------------- |
+| `cycle`      | `number`(#cycle)                       | The sub-personality (cycle). |
+| `inner`      | [`Genius`](#inner)                     | The inner personality.       |
+| `lifeBase`   | [`LifeBase`](#lifebase)                | The life base.               |
+| `outer`      | [`Genius`](#outer)                     | The outer personality.       |
+| `potentials` | [`[Potential, Potential]`](#potential) | The potential.               |
+| `workStyle`  | [`Genius`](#workstyle)                 | The personality at working.  |
 
 # Union types
 
