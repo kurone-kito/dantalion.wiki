@@ -20,6 +20,8 @@ npm install --save @kurone-kito/dantalion-core
 
 # 2. Get the personality
 
+- API Reference: [[personality / getPersonality|API#personality-cli--getpersonality-library]]
+
 ## CLI edition
 
 ```sh
@@ -37,6 +39,8 @@ console.log(getPersonality('1993-10-09'));
 
 ## Result
 
+- Type reference: [[Personality|Types#personality]]
+
 ```json
 {
   "cycle": 10,
@@ -49,6 +53,8 @@ console.log(getPersonality('1993-10-09'));
 ```
 
 # 3. Get detailed information on personality
+
+- API Reference: [[detail / getDetail |API#detail-cli--getdetail-library]]
 
 ## CLI edition
 
@@ -66,6 +72,8 @@ console.log(getDetail('555'));
 ```
 
 ## Result
+
+- Type reference: [[Detail|Types#detail]]
 
 ```json
 {
