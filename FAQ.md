@@ -1,4 +1,4 @@
-# What is the correct answer rate?
+# How many is the correct answer rate?
 
 When we tried it in Japan, the correct answer rate was about _50%_ when face-to-face and more explanation, and about _20%_ when the non-face-to-face brief description was given. However, the number of samples is tiny at present, and this number is sensuous.
 
