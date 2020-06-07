@@ -64,11 +64,11 @@ interface Personality {
 | Property     | Type                                   | Description                  |
 | :----------- | :------------------------------------- | :--------------------------- |
 | `cycle`      | `number`(#cycle)                       | The sub-personality (cycle). |
-| `inner`      | [`Genius`](#inner)                     | The inner personality.       |
+| `inner`      | [`Genius`](#genius)                    | The inner personality.       |
 | `lifeBase`   | [`LifeBase`](#lifebase)                | The life base.               |
-| `outer`      | [`Genius`](#outer)                     | The outer personality.       |
+| `outer`      | [`Genius`](#genius)                    | The outer personality.       |
 | `potentials` | [`[Potential, Potential]`](#potential) | The potential.               |
-| `workStyle`  | [`Genius`](#workstyle)                 | The personality at working.  |
+| `workStyle`  | [`Genius`](#genius)                    | The personality at working.  |
 
 # Union types
 
