@@ -10,6 +10,7 @@ It can specify a birthday within the range from February 1, 1873, to December 31
 
 - [[Getting started]]
 - [[API]]
+  - [[Types]]
 - [[FAQ]]
 
 # License
