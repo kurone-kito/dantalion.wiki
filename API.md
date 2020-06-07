@@ -31,7 +31,7 @@ type getDetail = (genius: Genius) => Detail | undefined;
 
 ### Parameters
 
-- [[`genius`|Types#genius]]: The types of personality.
+- [[genius|Types#detail]]: The types of personality
 
 ### Returns
 
