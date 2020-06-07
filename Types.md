@@ -18,7 +18,7 @@ interface Affinity {
 | `biz`    | [`Record<Genius, AffinityLevel>`](#affinitylevel) | for business. |
 | `love`   | [`Record<Genius, AffinityLevel>`](#affinitylevel) | for romance.  |
 
-#### `AllTypes`
+## `AllTypes`
 
 All types list.
 
