@@ -13,10 +13,10 @@ interface Affinity {
 }
 ```
 
-| Property | Type                                                    | Description   |
-| :------- | :------------------------------------------------------ | :------------ |
-| `biz`    | [[`Record<Genius, AffinityLevel>`|types#affinitylevel]] | for business. |
-| `love`   | [[`Record<Genius, AffinityLevel>`|types#affinitylevel]] | for romance.  |
+| Property | Type                                              | Description   |
+| :------- | :------------------------------------------------ | :------------ |
+| `biz`    | [`Record<Genius, AffinityLevel>`](#affinitylevel) | for business. |
+| `love`   | [`Record<Genius, AffinityLevel>`](#affinitylevel) | for romance.  |
 
 ### `Detail`
 
