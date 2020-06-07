@@ -8,9 +8,9 @@ It can specify a birthday within the range from February 1, 1873, to December 31
 
 # Contents
 
-- [[Getting started|getting-started]]
-- [[API|api]]
-- [[FAQ|faq]]
+- [[Getting started]]
+- [[API]]
+- [[FAQ]]
 
 # License
 
