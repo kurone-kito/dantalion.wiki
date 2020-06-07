@@ -18,6 +18,38 @@ interface Affinity {
 | `biz`    | [`Record<Genius, AffinityLevel>`](#affinitylevel) | for business. |
 | `love`   | [`Record<Genius, AffinityLevel>`](#affinitylevel) | for romance.  |
 
+#### `AllTypes`
+
+All types list.
+
+```ts
+export interface AllTypes {
+  readonly brain: readonly Brain[];
+  readonly communication: readonly Communication[];
+  readonly genius: readonly Genius[];
+  readonly lifeBase: readonly LifeBase[];
+  readonly management: readonly Management[];
+  readonly motivation: readonly Motivation[];
+  readonly position: readonly Position[];
+  readonly potential: readonly Potential[];
+  readonly response: readonly Response[];
+  readonly vector: readonly Vector[];
+}
+```
+
+| Property        | Type                                         | Description                                                   |
+| :-------------- | :------------------------------------------- | :------------------------------------------------------------ |
+| `brain`         | [`readonly Brain[]`](#brain)                 | The list that the types of thought methods.                   |
+| `communication` | [`readonly Communication[]`](#communication) | The list that the types of dialogue policy.                   |
+| `genius`        | [`readonly Genius[]`](#genius)               | The list of personality types.                                |
+| `lifeBase`      | [`readonly LifeBase[]`](#lifebase)           | The list that the base of ego type.                           |
+| `management`    | [`readonly Management[]`](#management)       | The list of the types that the risk management method.        |
+| `motivation`    | [`readonly Motivation[]`](#motivation)       | The list of the types that easy to the motivated environment. |
+| `position`      | [`readonly Position[]`](#position)           | The list of role types                                        |
+| `potential`     | [`readonly Potential[]`](#potential)         | The list of the types that the potential.                     |
+| `response`      | [`readonly Response[]`](#response)           | The list of the types that the role.                          |
+| `vector`        | [`readonly Vector[]`](#vector)               | The list of personality types.                                |
+
 ### `Detail`
 
 The detail for genius type.
