@@ -1,8 +1,8 @@
 # 0. System requirements
 
-- Node.js: v10.20 or later
+- Node.js: v12 or later
   - OS independent: If Node.js works, it probably works in all environments.
-- The app is written in ES2017. So, it should also work on some modern browsers.
+- The app is written in ES2019. So, it should also work on some modern browsers.
 
 # 1. Install
 
