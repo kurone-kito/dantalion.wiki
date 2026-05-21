@@ -84,7 +84,7 @@ The details for Personality.
 
 ```ts
 interface Personality {
-  cycle: number;
+  cycle: HeavenlyStem;
   inner: Genius;
   lifeBase: LifeBase;
   outer: Genius;
@@ -95,7 +95,7 @@ interface Personality {
 
 | Property     | Type                                   | Description                  |
 | :----------- | :------------------------------------- | :--------------------------- |
-| `cycle`      | `number`                               | The sub-personality (cycle). |
+| `cycle`      | [`HeavenlyStem`](#heavenlystem)        | The sub-personality (cycle). |
 | `inner`      | [`Genius`](#genius)                    | The inner personality.       |
 | `lifeBase`   | [`LifeBase`](#lifebase)                | The life base.               |
 | `outer`      | [`Genius`](#genius)                    | The outer personality.       |
@@ -179,6 +179,27 @@ type Genius =
 | `789` | This type of person value experience and achievement. Also, they prefer to be quiet.    |
 | `888` | This type of person value the spirit of challenge and are interested in various things. |
 | `919` | This type of person has the quick situational judgment and also is good at bargaining.  |
+
+### `HeavenlyStem`
+
+The heavenly stem (天干, Tian Gan) — the ten-phase sub-personality cycle.
+
+```ts
+type HeavenlyStem = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10;
+```
+
+| Value | Stem |
+| :---: | :--: |
+|   1   |  甲  |
+|   2   |  乙  |
+|   3   |  丙  |
+|   4   |  丁  |
+|   5   |  戊  |
+|   6   |  己  |
+|   7   |  庚  |
+|   8   |  辛  |
+|   9   |  壬  |
+|  10   |  癸  |
 
 ### `LifeBase`
 
